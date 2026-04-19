@@ -1,0 +1,15 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.history/
+.vscode/
+.idea/
+
+# Temporary files
+tmps/
+
+# Python cache
+__pycache__/
+*.pyc

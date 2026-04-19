@@ -1,0 +1,334 @@
+{
+  "files": [
+    {
+      "object_name": "CN_Basic-Security-Requirements-for-Generative-AI-Services_GenAI-Security-Requirements_2024-02_d4ce8a395f.pdf",
+      "region": "CN",
+      "name": "Basic-Security-Requirements-for-Generative-AI-Services",
+      "abbr": "GenAI-Security-Requirements",
+      "date": "2024-02",
+      "md5": "d4ce8a395f",
+      "category": [
+        "1"
+      ]
+    },
+    {
+      "object_name": "CN_Cryptography-Law_CL_2020-01_072ab21f32.pdf",
+      "region": "CN",
+      "name": "Cryptography-Law",
+      "abbr": "CL",
+      "date": "2020-01",
+      "md5": "072ab21f32",
+      "category": [
+        "1"
+      ]
+    },
+    {
+      "object_name": "CN_Cybersecurity-Law_CSL_2017-06_927c6e5775.pdf",
+      "region": "CN",
+      "name": "Cybersecurity-Law",
+      "abbr": "CSL",
+      "date": "2017-06",
+      "md5": "927c6e5775",
+      "category": [
+        "1"
+      ]
+    },
+    {
+      "object_name": "CN_Cybersecurity-Review-Measures_CRM_2022-02_b2dac4e90c.pdf",
+      "region": "CN",
+      "name": "Cybersecurity-Review-Measures",
+      "abbr": "CRM",
+      "date": "2022-02",
+      "md5": "b2dac4e90c",
+      "category": [
+        "1"
+      ]
+    },
+    {
+      "object_name": "CN_Data-Security-Law_DSL_2021-09_a9b79eaee9.pdf",
+      "region": "CN",
+      "name": "Data-Security-Law",
+      "abbr": "DSL",
+      "date": "2021-09",
+      "md5": "a9b79eaee9",
+      "category": [
+        "1"
+      ]
+    },
+    {
+      "object_name": "CN_Guidelines-for-Filing-the-Security-Assessment-of-Data-Exports_GFSADE_2022-08_0039fa0492.pdf",
+      "region": "CN",
+      "name": "Guidelines-for-Filing-the-Security-Assessment-of-Data-Exports",
+      "abbr": "GFSADE",
+      "date": "2022-08",
+      "md5": "0039fa0492",
+      "category": [
+        "3"
+      ]
+    },
+    {
+      "object_name": "CN_Information-Security-Technology-Personal-Information-Security-Specification_GB-T-35273_2020-10_3f3041efab.pdf",
+      "region": "CN",
+      "name": "Information-Security-Technology-Personal-Information-Security-Specification",
+      "abbr": "GB-T-35273",
+      "date": "2020-10",
+      "md5": "3f3041efab",
+      "category": [
+        "2"
+      ]
+    },
+    {
+      "object_name": "CN_Interim-Measures-for-the-Management-of-Generative-AI-Services_GenAI-Measures_2023-08_66db9f0d0d.pdf",
+      "region": "CN",
+      "name": "Interim-Measures-for-the-Management-of-Generative-AI-Services",
+      "abbr": "GenAI-Measures",
+      "date": "2023-08",
+      "md5": "66db9f0d0d",
+      "category": [
+        "1"
+      ]
+    },
+    {
+      "object_name": "CN_Measures-for-the-Security-Assessment-of-Data-Exports_MSADE_2022-09_0f3675baa9.pdf",
+      "region": "CN",
+      "name": "Measures-for-the-Security-Assessment-of-Data-Exports",
+      "abbr": "MSADE",
+      "date": "2022-09",
+      "md5": "0f3675baa9",
+      "category": [
+        "1"
+      ]
+    },
+    {
+      "object_name": "CN_Measures-on-Standard-Contracts-for-Cross-Border-Transfer-of-Personal-Information_SCC-Measures_2023-06_f6d746a2c1.pdf",
+      "region": "CN",
+      "name": "Measures-on-Standard-Contracts-for-Cross-Border-Transfer-of-Personal-Information",
+      "abbr": "SCC-Measures",
+      "date": "2023-06",
+      "md5": "f6d746a2c1",
+      "category": [
+        "1"
+      ]
+    },
+    {
+      "object_name": "CN_Personal-Information-Protection-Law_PIPL_2021-11_e409827d35.pdf",
+      "region": "CN",
+      "name": "Personal-Information-Protection-Law",
+      "abbr": "PIPL",
+      "date": "2021-11",
+      "md5": "e409827d35",
+      "category": [
+        "1"
+      ]
+    },
+    {
+      "object_name": "CN_Regulations-on-Network-Data-Security-Management_NDS-Regulations_2025-01_0bf16fc175.pdf",
+      "region": "CN",
+      "name": "Regulations-on-Network-Data-Security-Management",
+      "abbr": "NDS-Regulations",
+      "date": "2025-01",
+      "md5": "0bf16fc175",
+      "category": [
+        "1"
+      ]
+    },
+    {
+      "object_name": "CN_Regulations-on-the-Security-Protection-of-Critical-Information-Infrastructure_CIIO-Regulations_2021-09_74dc04a9fc.pdf",
+      "region": "CN",
+      "name": "Regulations-on-the-Security-Protection-of-Critical-Information-Infrastructure",
+      "abbr": "CIIO-Regulations",
+      "date": "2021-09",
+      "md5": "74dc04a9fc",
+      "category": [
+        "1"
+      ]
+    },
+    {
+      "object_name": "EU_Artificial-Intelligence-Act-Briefing_AI-Act-Briefing_2024-09_fbdcd38a66.pdf",
+      "region": "EU",
+      "name": "Artificial-Intelligence-Act-Briefing",
+      "abbr": "AI-Act-Briefing",
+      "date": "2024-09",
+      "md5": "fbdcd38a66",
+      "category": [
+        "6"
+      ]
+    },
+    {
+      "object_name": "EU_Artificial-Intelligence-Act_AI-Act_2024-08_a31da461b0.pdf",
+      "region": "EU",
+      "name": "Artificial-Intelligence-Act",
+      "abbr": "AI-Act",
+      "date": "2024-08",
+      "md5": "a31da461b0",
+      "category": [
+        "1"
+      ]
+    },
+    {
+      "object_name": "EU_Cyber-Resilience-Act-Briefing_CRA-Briefing_2022-07_1efeb80a81.pdf",
+      "region": "EU",
+      "name": "Cyber-Resilience-Act-Briefing",
+      "abbr": "CRA-Briefing",
+      "date": "2022-07",
+      "md5": "1efeb80a81",
+      "category": [
+        "6"
+      ]
+    },
+    {
+      "object_name": "EU_Data-Act-Briefing_Data-Act-Briefing_2022-07_0ec6b1de3f.pdf",
+      "region": "EU",
+      "name": "Data-Act-Briefing",
+      "abbr": "Data-Act-Briefing",
+      "date": "2022-07",
+      "md5": "0ec6b1de3f",
+      "category": [
+        "6"
+      ]
+    },
+    {
+      "object_name": "EU_Digital-Markets-Act-Briefing_DMA-Briefing_2022-06_38f3f08fcf.pdf",
+      "region": "EU",
+      "name": "Digital-Markets-Act-Briefing",
+      "abbr": "DMA-Briefing",
+      "date": "2022-06",
+      "md5": "38f3f08fcf",
+      "category": [
+        "6"
+      ]
+    },
+    {
+      "object_name": "EU_Digital-Operational-Resilience-Act_DORA_2025-01_4678ae2ba9.pdf",
+      "region": "EU",
+      "name": "Digital-Operational-Resilience-Act",
+      "abbr": "DORA",
+      "date": "2025-01",
+      "md5": "4678ae2ba9",
+      "category": [
+        "1"
+      ]
+    },
+    {
+      "object_name": "EU_General-Data-Protection-Regulation_GDPR_2018-05_b5d6ffe189.pdf",
+      "region": "EU",
+      "name": "General-Data-Protection-Regulation",
+      "abbr": "GDPR",
+      "date": "2018-05",
+      "md5": "b5d6ffe189",
+      "category": [
+        "1"
+      ]
+    },
+    {
+      "object_name": "EU_Network-and-Information-Systems-Directive-2_NIS2_2023-01_b81b076fda.pdf",
+      "region": "EU",
+      "name": "Network-and-Information-Systems-Directive-2",
+      "abbr": "NIS2",
+      "date": "2023-01",
+      "md5": "b81b076fda",
+      "category": [
+        "1"
+      ]
+    },
+    {
+      "object_name": "EU_ePrivacy-Directive_ePrivacy_2002-07_247abb8500.pdf",
+      "region": "EU",
+      "name": "ePrivacy-Directive",
+      "abbr": "ePrivacy",
+      "date": "2002-07",
+      "md5": "247abb8500",
+      "category": [
+        "1"
+      ]
+    },
+    {
+      "object_name": "INTL_ISO-IEC-27001-Overview_ISO27001_2024-05_6655481ae2.pdf",
+      "region": "INTL",
+      "name": "ISO-IEC-27001-Overview",
+      "abbr": "ISO27001",
+      "date": "2024-05",
+      "md5": "6655481ae2",
+      "category": [
+        "2"
+      ]
+    },
+    {
+      "object_name": "JP_Act-on-the-Protection-of-Personal-Information_APPI_2022-04_ccadaa547f.pdf",
+      "region": "JP",
+      "name": "Act-on-the-Protection-of-Personal-Information",
+      "abbr": "APPI",
+      "date": "2022-04",
+      "md5": "ccadaa547f",
+      "category": [
+        "1"
+      ]
+    },
+    {
+      "object_name": "US_Assessing-Enhanced-Security-Requirements-for-Controlled-Unclassified-Information_SP800-172A_2022-03_31fd1dd7b9.pdf",
+      "region": "US",
+      "name": "Assessing-Enhanced-Security-Requirements-for-Controlled-Unclassified-Information",
+      "abbr": "SP800-172A",
+      "date": "2022-03",
+      "md5": "31fd1dd7b9",
+      "category": [
+        "3"
+      ]
+    },
+    {
+      "object_name": "US_California-Consumer-Privacy-Act_CCPA_2020-01_b17b717347.pdf",
+      "region": "US",
+      "name": "California-Consumer-Privacy-Act",
+      "abbr": "CCPA",
+      "date": "2020-01",
+      "md5": "b17b717347",
+      "category": [
+        "1"
+      ]
+    },
+    {
+      "object_name": "US_California-Privacy-Rights-Act-Briefing_CPRA-Briefing_2021-07_5025c3882f.pdf",
+      "region": "US",
+      "name": "California-Privacy-Rights-Act-Briefing",
+      "abbr": "CPRA-Briefing",
+      "date": "2021-07",
+      "md5": "5025c3882f",
+      "category": [
+        "6"
+      ]
+    },
+    {
+      "object_name": "US_NIST-Privacy-Framework-A-Tool-for-Improving-Privacy-Through-Enterprise-Risk-Management_PF-1-0_2020-01_b59a72c0c9.pdf",
+      "region": "US",
+      "name": "NIST-Privacy-Framework-A-Tool-for-Improving-Privacy-Through-Enterprise-Risk-Management",
+      "abbr": "PF-1-0",
+      "date": "2020-01",
+      "md5": "b59a72c0c9",
+      "category": [
+        "4"
+      ]
+    },
+    {
+      "object_name": "US_Protecting-Controlled-Unclassified-Information-in-Nonfederal-Systems-and-Organizations_SP800-171r3_2024-05_edc95cd54a.pdf",
+      "region": "US",
+      "name": "Protecting-Controlled-Unclassified-Information-in-Nonfederal-Systems-and-Organizations",
+      "abbr": "SP800-171r3",
+      "date": "2024-05",
+      "md5": "edc95cd54a",
+      "category": [
+        "3"
+      ]
+    },
+    {
+      "object_name": "US_The-NIST-Cybersecurity-Framework-2-0_CSF-2-0_2024-02_1bd3280a73.pdf",
+      "region": "US",
+      "name": "The-NIST-Cybersecurity-Framework-2-0",
+      "abbr": "CSF-2-0",
+      "date": "2024-02",
+      "md5": "1bd3280a73",
+      "category": [
+        "4"
+      ]
+    }
+  ]
+}
